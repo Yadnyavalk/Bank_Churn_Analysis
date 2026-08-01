@@ -237,6 +237,21 @@ Key analyses include:
 
 ---
 
+# 📎 Project Resources
+
+Access the complete project files below:
+
+- 📊 **Power BI Dashboard (PDF)**  
+  👉 [Open Dashboard](./Bank_customer_churn_analysis_power_bi_pdf.pdf)
+
+- 📝 **SQL Analysis Document**  
+  👉 [Open SQL Analysis](./Bank_churn_sql_analysis.docx)
+
+- 📂 **Dataset**  
+  👉 [Download Dataset](./Bank_Churn.csv)
+
+---
+
 # 📚 Learning Outcomes
 
 This project demonstrates an end-to-end data analytics workflow by combining SQL-based business analysis with interactive Power BI dashboards. It showcases the ability to clean and analyze data, build meaningful KPIs, identify customer churn patterns, develop risk-based customer segmentation, and communicate actionable business insights through effective visualizations.
