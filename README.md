@@ -1,72 +1,92 @@
 # 📊 Bank Customer Churn Analysis | SQL + Power BI
 
-Customer churn is one of the most expensive problems a retail bank can face — acquiring a new customer costs significantly more than retaining an existing one, and every churned account represents lost revenue, lost cross-sell potential, and a signal that something in the customer experience broke down.
+## 📌 Project Overview
 
-This project analyzes a 10,000-customer dataset from a multinational bank operating across **France, Germany, and Spain** to understand *who* is churning, *why* they're churning, and *where* the business should focus retention efforts. The workflow moves through SQL-based exploratory analysis to answer targeted business questions, followed by an interactive Power BI dashboard built for executive decision-making.
+Customer churn is one of the most critical business challenges in the banking industry, as retaining existing customers is significantly more cost-effective than acquiring new ones. Understanding why customers leave enables organizations to improve customer satisfaction, reduce revenue loss, and design targeted retention strategies.
 
-**Objective:** Identify the customer segments and risk factors most associated with churn, and translate those findings into actionable retention strategies for bank leadership.
+This project analyzes bank customer data using **MySQL** for business analysis and **Power BI** for interactive visualization. SQL was used to answer key business questions, while Power BI transformed the results into an executive dashboard that provides insights into customer demographics, churn behavior, customer segmentation, and risk analysis.
 
-**Outcome:** A 3-page interactive Power BI dashboard (Executive Overview, Customer Segmentation, Customer Risk Analysis) surfacing that **~20% of customers have churned**, with churn concentrated among customers aged 41–50, single-product holders, and Fair/Poor credit bands — enabling the bank to prioritize retention spend where it matters most.
+The dashboard enables stakeholders to identify high-risk customers, understand churn patterns, and make informed business decisions through interactive visualizations and KPI tracking.
 
 ---
 
 # 📁 Repository Structure
 
-```
+```text
 Bank-Customer-Churn-Analysis/
 │
 ├── Bank_Churn.csv
 ├── Bank_customer_churn_analysis_power_bi_pdf.pdf
+├── Bank_churn_sql_analysis.docx
 ├── Executive_overview.png
 ├── Customer_segmentation.png
 ├── customer_risk_analysis.png
-├── SQL Business Questions.docx
-└── README.md
+├── README.md
 ```
 
 ---
 
 # 📂 Dataset
 
-The dataset (`Bank_Churn.csv`) contains 10,000 bank customer records with the following attribute categories:
+The project uses a bank customer dataset containing demographic, financial, and banking-related information to analyze customer churn patterns.
 
-- **Customer Demographics:** Age, Geography (France, Germany, Spain), Gender
-- **Financial Attributes:** Account Balance, Estimated Salary, Credit Score
-- **Banking Behavior:** Number of Products Held, Tenure (years with bank), Active/Inactive Membership Status
-- **Churn Status:** Whether the customer exited the bank (churned) or remains an active customer
+The dataset includes:
+
+- Customer demographics (Age, Gender, Geography)
+- Financial attributes (Credit Score, Balance)
+- Banking behavior (Tenure, Number of Products, Active Member Status)
+- Customer churn status (Exited/Churned)
+
+This information is used to identify customer segments, evaluate churn risk, and discover business opportunities for customer retention.
 
 ---
 
 # ❓ Business Questions
 
-1. What is the overall customer churn rate, and how many customers are inactive?
+The SQL analysis answers business questions such as:
+
+1. What is the overall customer churn rate?
 2. Which country has the highest number of churned customers?
-3. Which age group is most likely to churn?
-4. Is there a gender-based difference in churn behavior?
-5. Does a higher account balance correlate with customer retention?
-6. Which balance band and credit score band show the highest churn?
-7. How does the number of products held affect churn likelihood?
-8. Does account tenure influence a customer's likelihood of churning?
-9. What proportion of customers fall into a "High Risk" churn category?
-10. Which geography has the highest concentration of high-risk customers?
+3. Which age group contributes the most to customer churn?
+4. How does customer churn vary by gender?
+5. What is the relationship between customer activity status and churn?
+6. How does customer tenure impact churn?
+7. Which balance range has the highest churn?
+8. How does credit score affect customer churn?
+9. How many products do churned customers typically own?
+10. Which customers are classified as high risk?
+11. How are customers distributed across different risk categories?
+12. Which geography contains the highest number of high-risk customers?
 
 ---
 
 # ⚙️ Project Workflow
 
-```
+```text
 Dataset
-   ↓
+
+        ↓
+
 Data Cleaning
-   ↓
+
+        ↓
+
 SQL Analysis
-   ↓
+
+        ↓
+
 Business Questions
-   ↓
+
+        ↓
+
 Power BI Dashboard
-   ↓
+
+        ↓
+
 Business Insights
-   ↓
+
+        ↓
+
 Business Recommendations
 ```
 
@@ -76,11 +96,11 @@ Business Recommendations
 
 | Tool | Purpose |
 |------|---------|
-| SQL / MySQL | Data querying, business question analysis |
-| Power BI | Interactive dashboard development |
-| DAX | Calculated measures and KPIs |
-| Power Query | Data transformation and modeling |
-| Excel | Initial data review and validation |
+| SQL | Data Analysis & Business Queries |
+| MySQL | Database Management |
+| Power BI | Dashboard Development |
+| DAX | KPI & Measure Calculations |
+| Microsoft Excel | Data Preparation |
 
 ---
 
@@ -90,9 +110,13 @@ Business Recommendations
 
 ![Executive Overview](Executive_overview.png)
 
+---
+
 ## Customer Segmentation
 
 ![Customer Segmentation](Customer_segmentation.png)
+
+---
 
 ## Customer Risk Analysis
 
@@ -102,53 +126,94 @@ Business Recommendations
 
 # 📈 Dashboard Features
 
-### Executive Overview
-A high-level summary page for leadership, showing total customers, churned customers, inactive customers, average balance, and average credit score, broken down by country, age group, and gender to give a quick pulse on overall churn health.
+## Executive Overview
 
-### Customer Segmentation
-A deeper behavioral view segmenting churned customers by balance band, credit score band, number of products held, active/inactive status, and tenure — designed to identify *which* customer profiles are most vulnerable to attrition.
+Provides a high-level summary of customer churn across the bank, including:
 
-### Customer Risk Analysis
-A forward-looking risk view that scores customers on a risk scale, identifies high-risk accounts by geography and balance, and surfaces a detailed table of the highest-risk customers for targeted retention outreach.
+- Total customers
+- Total churned customers
+- Average credit score
+- Average account balance
+- Customer distribution by country
+- Churn by country
+- Churn by gender
+- Churn by age group
+- Executive business insights
+
+---
+
+## Customer Segmentation
+
+Analyzes customer characteristics to identify behavioral patterns influencing churn.
+
+The dashboard includes:
+
+- Churn by tenure
+- Churn by active vs inactive customers
+- Churn by balance bands
+- Churn by credit score categories
+- Churn by number of banking products
+
+---
+
+## Customer Risk Analysis
+
+Identifies customers with the highest probability of churn using risk scoring.
+
+Key analyses include:
+
+- High-risk vs low-risk customers
+- Risk point distribution
+- High-risk customer distribution by geography
+- High-risk customer table
+- Balance distribution of high-risk customers
+- Average risk score
+- Average products per customer
 
 ---
 
 # 📊 Key KPIs
 
 | KPI | Value |
-|-----|-------|
+|------|------:|
 | Total Customers | 10,000 |
 | Churned Customers | 2,037 |
 | Inactive Customers | 4,849 |
-| Average Balance | ₹76.5K |
 | Average Credit Score | 650.53 |
-| High Risk Customers | 5,840 (58.4%) |
+| Average Balance | ₹76.5K |
+| Male Churn Share | 55.9% |
+| Female Churn Share | 44.1% |
+| High Risk Customers | 5,840 |
 | High Balance Customers | 5,798 |
 | Average Risk Score | 2.72 |
-| Average Products Per Customer | 1.53 |
+| Average Products per Customer | 1.53 |
 
 ---
 
 # 🔍 Business Insights
 
-- **Germany has the highest churn volume** (814 customers), closely followed by France (810), while Spain trails at 413 — despite France having the largest overall customer base (5,014).
-- **Customers aged 41–50 churn the most** (788 customers), suggesting this life-stage segment may be underserved by current retention or product offerings.
-- **Male customers churn at a higher rate** (55.9%) compared to female customers (44.1%).
-- **Single-product customers are the most likely to churn** (1,409 out of ~2,037), indicating low product engagement is a strong churn predictor.
-- **High balance does not guarantee retention** — the 80K+ balance band accounts for the largest share of churned customers (1,408), challenging the assumption that high-value customers are automatically loyal.
-- **Fair and Poor credit bands dominate churn** (685 and 520 respectively), pointing to a link between credit health and attrition risk.
-- **58.4% of the customer base is classified as high risk**, with France carrying the largest share of high-risk customers by geography (2,654).
+- Nearly **20%** of customers have churned.
+- Germany records the highest number of churned customers.
+- Customers aged **41–50** contribute the highest churn.
+- Male customers account for a larger share of churn compared to female customers.
+- Inactive customers exhibit significantly higher churn than active customers.
+- Customers with lower credit scores tend to churn more frequently.
+- Customers owning a single banking product represent the largest proportion of churned customers.
+- More than half of the customer base falls into the high-risk category.
+- High account balance alone does not guarantee customer retention.
 
 ---
 
 # 💡 Business Recommendations
 
-- Launch targeted retention campaigns for customers holding only one product, offering bundled products or incentives to increase engagement.
-- Prioritize proactive outreach to high-balance customers, since balance alone is not preventing churn.
-- Design age-specific retention programs for the 41–50 segment, such as loyalty benefits or dedicated relationship management.
-- Investigate service or engagement gaps in Germany and France, the two highest-churn markets.
-- Build a credit-health-aware retention model, since Fair/Poor credit band customers show elevated churn.
-- Use the high-risk customer list to drive a prioritized outbound retention program for the highest-value at-risk accounts.
+- Develop personalized retention campaigns for high-risk customers.
+- Increase engagement initiatives for inactive customers.
+- Introduce loyalty programs for long-tenured customers.
+- Improve customer experience for middle-aged customer segments.
+- Offer tailored financial products to customers with lower credit scores.
+- Monitor customers with multiple churn risk indicators using automated alerts.
+- Expand customer relationship management strategies in regions with higher churn rates.
+- Track churn KPIs regularly through Power BI dashboards for proactive decision-making.
 
 ---
 
@@ -159,6 +224,7 @@ A forward-looking risk view that scores customers on a risk scale, identifies hi
 - Power BI
 - DAX
 - Data Cleaning
+- Data Analysis
 - KPI Development
 - Business Intelligence
 - Customer Segmentation
@@ -166,25 +232,30 @@ A forward-looking risk view that scores customers on a risk scale, identifies hi
 - Dashboard Design
 - Data Visualization
 - Analytical Thinking
+- Business Insights Generation
+- Data Storytelling
 
 ---
 
 # 📚 Learning Outcomes
 
-This project strengthened my ability to translate raw transactional data into a structured analytical workflow — from writing SQL queries that answer specific business questions, to modeling that data in Power BI, to designing DAX measures that power an executive-ready dashboard. It also sharpened my ability to move beyond reporting numbers and toward telling a business story: connecting churn patterns to root causes and translating those causes into recommendations a bank's leadership could act on.
+This project demonstrates an end-to-end data analytics workflow by combining SQL-based business analysis with interactive Power BI dashboards. It showcases the ability to clean and analyze data, build meaningful KPIs, identify customer churn patterns, develop risk-based customer segmentation, and communicate actionable business insights through effective visualizations.
 
 ---
 
 # 🚀 Future Enhancements
 
-- Build a predictive churn model to flag at-risk customers before they exit
-- Integrate machine learning for automated risk scoring
-- Add Customer Lifetime Value (CLV) analysis to prioritize retention spend
-- Set up automated Power BI dataset refresh
-- Add interactive drill-through reports for individual customer profiles
+- Predictive customer churn model using Machine Learning
+- Customer Lifetime Value (CLV) analysis
+- Automated Power BI data refresh
+- Interactive drill-through reports
+- Customer retention prediction dashboard
+- Time-series churn trend analysis
+- Real-time database connectivity
+- Advanced customer segmentation using clustering techniques
 
 ---
 
 # 👨‍💻 About This Project
 
-This project demonstrates end-to-end Data Analytics capability — from raw data cleaning and SQL-based business analysis to interactive Power BI dashboard development and executive-level business storytelling. It reflects the kind of structured, insight-to-action thinking expected of a Data Analyst working with real business stakeholders, and is part of my ongoing portfolio of applied analytics projects.
+This project demonstrates a complete **Data Analytics** workflow—from data exploration and SQL-based business analysis to interactive Power BI dashboard development. It highlights practical skills in querying data, creating KPIs with DAX, designing business dashboards, and translating analytical findings into actionable recommendations. The project reflects the analytical, technical, and visualization capabilities expected of a Data Analyst while providing meaningful business insights for customer retention and decision-making.
